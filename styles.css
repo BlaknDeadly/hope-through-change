@@ -63,15 +63,22 @@ nav .btn { min-height: 46px; padding: 10px 22px; font-size: 17px; }
 /* Programs */
 .programs, .story { padding-top: 0; scroll-margin-top: 40px; }
 .programs h2 { margin-bottom: 36px; }
-.grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px; }
+.grid { display: grid; gap: 20px; }
 article { border-radius: var(--r); padding: clamp(28px, 3vw, 42px); display: flex; flex-direction: column; gap: 14px; }
-.art { grid-row: span 2; padding: 0; overflow: hidden; background: var(--peach); gap: 0; }
+.art { padding: 0; overflow: hidden; background: var(--peach); gap: 0; }
 .art img { width: 100%; flex: 1; object-fit: cover; }
 .art div { padding: clamp(28px, 3vw, 42px); display: flex; flex-direction: column; gap: 14px; }
 .well { background: var(--earth); color: #fff; }
-.your { background: var(--coral); }
+.art h4 { margin: 14px 0 0; padding-top: 26px; border-top: 1px solid var(--coral); font: 600 clamp(21px, 1.8vw, 25px)/1.2 var(--head); }
 .fit { margin-top: auto; padding-top: 10px; font: 600 19px/1.35 var(--head); }
 .also { margin-top: 28px; max-width: none; }
+
+@media (min-width: 861px) {
+  .art { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .art img { height: 100%; }
+  .well { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 clamp(28px, 3vw, 42px); align-items: start; }
+  .well h3 { grid-row: span 2; }
+}
 
 /* Approach */
 .approach { background: var(--deep); color: #fff; }
