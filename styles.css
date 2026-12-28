@@ -94,10 +94,12 @@ article { border-radius: var(--r); padding: clamp(28px, 3vw, 42px); display: fle
 .partners li { padding: 16px 0; border-bottom: 1px solid var(--line); font-size: 19px; line-height: 1.4; }
 
 /* Story */
-.story { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px clamp(40px, 6vw, 88px); }
-.story img { width: 100%; height: 100%; object-fit: cover; object-position: 80% 50%; border-radius: var(--r); }
 .story h2 { margin-bottom: 18px; }
 .story ol { margin-top: 28px; }
+@media (min-width: 861px) {
+  .story > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: clamp(40px, 7vw, 104px); }
+  .story ol { grid-area: 1 / 2 / span 2; margin-top: 0; }
+}
 .story li { display: grid; grid-template-columns: 76px 1fr; padding: 12px 0; line-height: 1.45; }
 .story b { font: 600 21px/1.25 var(--head); color: var(--earth); }
 
@@ -144,13 +146,12 @@ footer :focus-visible, .approach :focus-visible { outline-color: var(--coral); }
 
 @media (max-width: 860px) {
   body { font-size: 17px; }
-  .hero, .meet, .grid, .intro, .partners, .story, .contact { grid-template-columns: minmax(0, 1fr); }
+  .hero, .meet, .grid, .intro, .partners, .contact { grid-template-columns: minmax(0, 1fr); }
   .hero { min-height: 0; }
   .hero > div:first-child { padding: 40px var(--gutter) 44px; gap: 22px; }
   .hero p { font-size: 18px; }
   .mark { order: -1; padding: 32px var(--gutter); border-radius: 0 0 36px 36px; }
   .mark img { width: min(74%, 320px); }
-  .story img { aspect-ratio: 4 / 3; height: auto; }
   .art img { aspect-ratio: 3 / 2; }
 }
 
