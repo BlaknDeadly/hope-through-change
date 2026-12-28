@@ -54,8 +54,8 @@ nav .btn { min-height: 46px; padding: 10px 22px; font-size: 17px; }
 .acts { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 26px; }
 
 /* Deborah */
-.meet { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px clamp(40px, 7vw, 104px); align-items: center; }
-.meet img { width: 100%; border-radius: var(--r); }
+.meet { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1fr); gap: 40px clamp(40px, 7vw, 104px); align-items: center; }
+.meet img { width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 60% 42%; border-radius: var(--r); }
 .meet p { margin-top: 20px; }
 .meet .lead { font: 500 clamp(21px, 1.9vw, 26px)/1.4 var(--head); color: var(--earth); }
 .more { font: 600 19px/1.4 var(--head); color: var(--earth); display: inline-block; padding: 8px 0; }
@@ -96,10 +96,8 @@ article { border-radius: var(--r); padding: clamp(28px, 3vw, 42px); display: fle
 /* Story */
 .story h2 { margin-bottom: 18px; }
 .story ol { margin-top: 28px; }
-@media (min-width: 861px) {
-  .story > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: clamp(40px, 7vw, 104px); }
-  .story ol { grid-area: 1 / 2 / span 2; margin-top: 0; }
-}
+.story { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px clamp(40px, 6vw, 88px); align-items: center; }
+.story img { width: 100%; border-radius: var(--r); }
 .story li { display: grid; grid-template-columns: 76px 1fr; padding: 12px 0; line-height: 1.45; }
 .story b { font: 600 21px/1.25 var(--head); color: var(--earth); }
 
@@ -146,7 +144,7 @@ footer :focus-visible, .approach :focus-visible { outline-color: var(--coral); }
 
 @media (max-width: 860px) {
   body { font-size: 17px; }
-  .hero, .meet, .grid, .intro, .partners, .contact { grid-template-columns: minmax(0, 1fr); }
+  .hero, .meet, .grid, .intro, .partners, .story, .contact { grid-template-columns: minmax(0, 1fr); }
   .hero { min-height: 0; }
   .hero > div:first-child { padding: 40px var(--gutter) 44px; gap: 22px; }
   .hero p { font-size: 18px; }
