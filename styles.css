@@ -54,8 +54,8 @@ nav .btn { min-height: 46px; padding: 10px 22px; font-size: 17px; }
 .acts { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 26px; }
 
 /* Deborah */
-.meet { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1fr); gap: 40px clamp(40px, 7vw, 104px); align-items: center; }
-.meet img { width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 60% 42%; border-radius: var(--r); }
+.meet { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px clamp(40px, 7vw, 104px); align-items: center; }
+.meet img { width: 100%; border-radius: var(--r); }
 .meet p { margin-top: 20px; }
 .meet .lead { font: 500 clamp(21px, 1.9vw, 26px)/1.4 var(--head); color: var(--earth); }
 .more { font: 600 19px/1.4 var(--head); color: var(--earth); display: inline-block; padding: 8px 0; }
